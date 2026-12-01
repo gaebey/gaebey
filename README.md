@@ -1,8 +1,10 @@
-&#x20;\<p align="center">   \<img src="assets/banner.gif" width="100%" /> \</p>
+&#x20;<p align="center">
+&#x20; <img src="assets/banner.gif" width="100%" />
+</p>
 
-\<h1 align="center">what does the raga say: hi! 😸\</h1>
+<h1 align="center">raga says hi! 😺</h1>
 
-\<p align="center">   Software Developer | Roblox & Luau | Python | Networking & Cybersecurity \</p>
+<p align="center">   Software Developer | Roblox & Luau | Python | Networking & Cybersecurity </p>
 
 ---
 
@@ -18,13 +20,15 @@ I'm a developer interested in how systems are built, how they're attacked, and h
 
 ### technologies & tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=lua,python,git,github,vscode,linux](https://skillicons.dev/icons?i=lua,python,git,github,vscode,linux)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=lua,python,git,github,vscode,linux" />
+</p>
 
 ### featured projects
 
-| [nlarp](https://github.com/gaebey)                 | networking / security utilities |
+| Project                            | Description                     |
+| ---------------------------------- | ------------------------------- |
+| [nlarp](https://github.com/gaebey) | Networking / security utilities |
 
 ### currently learning
 
@@ -36,6 +40,6 @@ I'm a developer interested in how systems are built, how they're attacked, and h
 
 ---
 
-\<p align="center">
-&#x20; \<i>"i make AND break things, not or."\</i>
-\</p>
+<p align="center">
+&#x20; <i>"i make AND break things, not or."</i>
+</p>
