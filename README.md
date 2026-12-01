@@ -28,7 +28,7 @@ I'm a developer interested in how systems are built, how they're attacked, and h
 
 | Project                            | Description                     |
 | ---------------------------------- | ------------------------------- |
-| [nlarp](https://github.com/gaebey) | Networking / security utilities |
+| [nlarp](https://github.com/gaebey/nlarp) | Networking / security utilities |
 
 ### currently learning
 
